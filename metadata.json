@@ -1,0 +1,8 @@
+{
+  "name": "CARVO E-Commerce - Roadside Safety 2050",
+  "description": "High-end, mobile-first e-commerce for futuristic roadside rescue systems with Shopify-ready architecture.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
