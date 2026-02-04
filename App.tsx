@@ -8,6 +8,7 @@ import {
   Briefcase, CheckCircle2, TrendingUp, TrendingDown, ShieldCheck, XCircle, Terminal, Cpu, ArrowDownIcon, Check,
   Instagram, Facebook, Twitter
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { ThinMotion } from './components/ThinMotion';
 import { BlueprintBackground } from './components/BlueprintBackground';
 import { SafetyAssistant } from './components/SafetyAssistant';
@@ -543,6 +544,7 @@ export const App: React.FC = () => {
         <InfoModal type={infoModalType} isOpen={!!infoModalType} onClose={() => setInfoModalType(null)} darkMode={darkMode} />
         <CookieBanner darkMode={darkMode} onOpenPrivacy={() => setInfoModalType('privacy')} />
       </div>
+      <Analytics />
       <style dangerouslySetInnerHTML={{ __html: `
         @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(50%); } }
         .animate-[marquee_40s_linear_infinite] { animation: marquee 40s linear infinite; width: fit-content; }
